@@ -1,7 +1,9 @@
 """模型配置 - 从模型定价 Excel 导出"""
 
-API_URL = "http://211.136.118.26:32001"
-API_KEY = "sk-dc94839f51444157dc2a68683be8518096af48d002d1e011"
+import os
+
+API_URL = os.environ.get("LLM_API_URL", "http://211.136.118.26:32001")
+API_KEY = os.environ.get("LLM_API_KEY", "")
 
 # (model_name, protocol, vendor)
 # protocol: openai / anthropic / gemini

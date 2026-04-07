@@ -19,8 +19,8 @@ import requests
 
 # ========== Config ==========
 
-API_URL = "http://211.136.118.26:32001"
-API_KEY = "sk-dc94839f51444157dc2a68683be8518096af48d002d1e011"
+API_URL = os.environ.get("LLM_API_URL", "http://211.136.118.26:32001")
+API_KEY = os.environ.get("LLM_API_KEY", "")
 CHECK_TIMEOUT = 30
 CONCURRENT_TEXT = 5
 

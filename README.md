@@ -23,11 +23,14 @@ python monitor.py --model claude-sonnet-4-6 gpt-5.4
 
 ## 配置
 
-编辑 `config.py` 修改 API 地址和 Key：
+通过环境变量配置（推荐）：
 
-```python
-API_URL = "http://your-api-server:port"
-API_KEY = "your-api-key"
+```bash
+export LLM_API_URL="http://your-api-server:port"
+export LLM_API_KEY="your-api-key"
+```
+
+或直接编辑 `config.py`。
 ```
 
 在 `TEXT_MODELS` 和 `IMAGE_MODELS` 列表中增减模型。
